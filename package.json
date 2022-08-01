@@ -16,7 +16,7 @@
   "scripts": {
     "add": "all-contributors add",
     "generate": "all-contributors generate",
-    "build": "webpack",
+    "build": "node init && webpack",
     "watch-fe-dev": "",
     "watch-jk-dev": "bundle exec jekyll serve --watch -l -H 0.0.0.0"
   },
